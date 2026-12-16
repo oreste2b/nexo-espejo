@@ -1,0 +1,26 @@
+[
+ {
+  "hash": "3f29c01f1fa1da59be7d5966a0428850f66cff5abc27adb6dfc4a28c076119e5",
+  "agent": "barret",
+  "label": "inicial",
+  "createdAt": "2026-12-16T14:25:06.026Z"
+ },
+ {
+  "hash": "809fc208379f7ea8427d7444deafe572b0821e43449d0ff928d0a551bf222185",
+  "agent": "claude",
+  "label": "inicial",
+  "createdAt": "2026-12-16T14:25:06.026Z"
+ },
+ {
+  "hash": "eb3e57a604bfaa654a81a1cbf7461080f01d3551ef086afc6df30edb541e4864",
+  "agent": "muse",
+  "label": "inicial",
+  "createdAt": "2026-12-16T14:25:06.026Z"
+ },
+ {
+  "hash": "043a6b90abfdd0653fb3eaa9a18a5f833a6d9ea74d0af03694ecce31b802d69a",
+  "agent": "charm",
+  "label": "inicial",
+  "createdAt": "2026-12-16T14:25:06.026Z"
+ }
+]
