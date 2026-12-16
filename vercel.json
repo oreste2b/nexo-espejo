@@ -1,4 +1,9 @@
 {
- "rewrites": [{ "source": "/((?!api/).*)", "destination": "/api/index?p=$1" }],
+ "rewrites": [
+  { "source": "/v1", "destination": "/api/v1?r=" },
+  { "source": "/v1/:path*", "destination": "/api/v1?r=:path*" },
+  { "source": "/aprobar", "destination": "/api/aprobar" },
+  { "source": "/((?!api/).*)", "destination": "/api/index?p=$1" }
+ ],
  "headers": [{ "source": "/(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }] }]
 }

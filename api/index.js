@@ -20,6 +20,8 @@ const LOCK = `<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta n
 module.exports = (req, res) => {
   const url = new URL(req.url, 'http://x');
   let p = (url.searchParams.get('p') || url.pathname).replace(/^\/+/, '');
+  // With an agent key in the header, /data.json is the live structured data from the agents API.
+  if (/^data\.json$/.test(p) && (req.headers['authorization'] || req.headers['x-nexo-key'] || url.searchParams.get('key'))) { req.url = '/api/v1?r=data.json' + (url.searchParams.get('key') ? '&key=' + encodeURIComponent(url.searchParams.get('key')) : ''); return require('./v1')(req, res); }
   let code = url.searchParams.get('k') || url.searchParams.get('code') || req.headers['x-nexo-code'];
   const parts = p.split('/').filter(Boolean);
   if (!code && parts[0] && /^[A-Z0-9]{5}(-[A-Z0-9]{5}){3}$/i.test(parts[0])) code = parts.shift();
