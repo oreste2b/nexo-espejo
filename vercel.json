@@ -1,21 +1,4 @@
 {
- "headers": [
-  {
-   "source": "/(.*)",
-   "headers": [
-    {
-     "key": "X-Robots-Tag",
-     "value": "noindex, nofollow"
-    },
-    {
-     "key": "Access-Control-Allow-Origin",
-     "value": "*"
-    },
-    {
-     "key": "Cache-Control",
-     "value": "public, max-age=300"
-    }
-   ]
-  }
- ]
+ "rewrites": [{ "source": "/((?!api/).*)", "destination": "/api/index?p=$1" }],
+ "headers": [{ "source": "/(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }] }]
 }
