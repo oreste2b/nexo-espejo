@@ -1,0 +1,5 @@
+# Nexo · espejo de tareas
+Actualizado 2026-12-16T12:42Z (UTC). 1 abiertas, 0 vencidas.
+JSON: /data.json
+
+- [ ] Revisar Nexo y decir qué ajustar | estado: Por hacer | área: Negocio | prioridad: Alta | fecha: 2026-12-17 | proyecto: Nexo

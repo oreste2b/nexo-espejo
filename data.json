@@ -1,0 +1,18 @@
+{
+ "updated": "2026-12-16T12:42Z",
+ "source": "Nexo (espejo de solo lectura)",
+ "openCount": 1,
+ "overdueCount": 0,
+ "tasks": [
+  {
+   "title": "Revisar Nexo y decir qué ajustar",
+   "status": "Por hacer",
+   "priority": "Alta",
+   "area": "Negocio",
+   "project": "Nexo",
+   "due": "2026-12-17",
+   "est": 0.5,
+   "spent": 0
+  }
+ ]
+}
